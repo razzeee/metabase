@@ -22,7 +22,7 @@ export const TableBody = styled.tbody<{
 export const TableCell = styled.td`
   overflow: hidden;
   text-overflow: ellipsis;
-  white-space: nowrap;
+  white-space: pre-wrap;
   max-width: 240px;
   padding: 0.125rem 0.0625rem;
 

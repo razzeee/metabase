@@ -31,7 +31,7 @@ export const Cell = styled.td`
   font-weight: 700;
   overflow: hidden;
   text-overflow: ellipsis;
-  white-space: nowrap;
+  white-space: pre-wrap;
   max-width: 220px;
 
   & + & {
